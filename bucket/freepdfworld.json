@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "description": "Offline-first PDF editor and converter with OCR",
+  "homepage": "https://freepdfworld.org",
+  "license": "AGPL-3.0-only",
+  "url": "https://github.com/FreePDFWorld/fpw-desktop-app/releases/download/v1.1.25/FreePDFWorld-Setup-1.1.25.exe",
+  "hash": "<YOUR_SHA256_HASH>",
+  "shortcuts": [
+    ["FreePDFWorld.exe", "FreePDFWorld"]
+  ],
+  "checkver": {
+    "github": "https://github.com/<owner>/<repo>"
+  },
+  "autoupdate": {
+    "url": "https://github.com/FreePDFWorld/fpw-desktop-app/releases/download/v$version/FreePDFWorld-Setup-$version.exe"
+  }
+}
